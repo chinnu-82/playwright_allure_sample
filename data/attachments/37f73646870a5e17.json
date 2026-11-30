@@ -1,0 +1,29 @@
+{
+  "total": 332,
+  "firstParty": 246,
+  "apiCalls": 22,
+  "failed": 25,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 48,
+  "p95Ms": 143,
+  "slowestUrl": "920ms https://otlp-http-production.shopifysvc.com/v1/metrics",
+  "byResourceType": {
+    "document": 9,
+    "other": 110,
+    "stylesheet": 4,
+    "script": 101,
+    "image": 62,
+    "ping": 16,
+    "fetch": 26,
+    "xhr": 4
+  },
+  "byStatus": {
+    "200": 284,
+    "204": 4,
+    "301": 5,
+    "302": 18,
+    "failed": 8,
+    "pending": 13
+  }
+}

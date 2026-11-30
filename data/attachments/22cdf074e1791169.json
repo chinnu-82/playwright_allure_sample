@@ -1,0 +1,28 @@
+{
+  "total": 197,
+  "firstParty": 151,
+  "apiCalls": 13,
+  "failed": 20,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 35,
+  "p95Ms": 117,
+  "slowestUrl": "161ms https://sauce-demo.myshopify.com/products/grey-jacket",
+  "byResourceType": {
+    "document": 8,
+    "other": 30,
+    "stylesheet": 4,
+    "script": 86,
+    "image": 40,
+    "ping": 12,
+    "fetch": 17
+  },
+  "byStatus": {
+    "200": 173,
+    "204": 4,
+    "301": 4,
+    "302": 2,
+    "failed": 8,
+    "pending": 6
+  }
+}

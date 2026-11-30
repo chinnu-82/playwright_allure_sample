@@ -1,0 +1,28 @@
+{
+  "total": 110,
+  "firstParty": 81,
+  "apiCalls": 8,
+  "failed": 11,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 58,
+  "p95Ms": 177,
+  "slowestUrl": "317ms https://sauce-demo.myshopify.com/search?type=product&q=sandals",
+  "byResourceType": {
+    "document": 4,
+    "other": 18,
+    "stylesheet": 2,
+    "script": 48,
+    "image": 21,
+    "ping": 6,
+    "fetch": 11
+  },
+  "byStatus": {
+    "200": 95,
+    "204": 2,
+    "301": 2,
+    "302": 2,
+    "failed": 4,
+    "pending": 5
+  }
+}
