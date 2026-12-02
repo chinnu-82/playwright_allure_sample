@@ -1,0 +1,13 @@
+2026-12-02T00:48:34.936Z [INFO ] (Customer login › "Forgot your password?" swaps the login form for the recovery form) ▶ START ""Forgot your password?" swaps the login form for the recovery form" (attempt 1, worker 1)
+2026-12-02T00:48:34.959Z [INFO ] (Customer login › "Forgot your password?" swaps the login form for the recovery form) Navigating to https://sauce-demo.myshopify.com/account/login
+2026-12-02T00:48:35.650Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-02T00:48:35.682Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form) Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2026-12-02T00:48:35.814Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-02T00:48:35.815Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-02T00:48:35.941Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-02T00:48:36.070Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-02T00:48:36.153Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-02T00:48:36.163Z [INFO ] (Customer login › "Forgot your password?" swaps the login form for the recovery form) ■ END status=passed duration=1227ms
