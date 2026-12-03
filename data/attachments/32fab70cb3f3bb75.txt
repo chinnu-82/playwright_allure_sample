@@ -1,0 +1,14 @@
+2026-12-03T05:58:33.311Z [INFO ] (Customer login › Login page renders every element a customer needs to sign in) ▶ START "Login page renders every element a customer needs to sign in" (attempt 1, worker 1)
+2026-12-03T05:58:33.319Z [INFO ] (Customer login › Login page renders every element a customer needs to sign in) Navigating to https://sauce-demo.myshopify.com/account/login
+2026-12-03T05:58:33.736Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-03T05:58:34.113Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-03T05:58:34.154Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in) Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2026-12-03T05:58:34.231Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-03T05:58:34.311Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:58:34.416Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:58:34.523Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:58:34.609Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:console) console.error: Provider's accounts list is empty.
+2026-12-03T05:58:34.921Z [INFO ] (Customer login › Login page renders every element a customer needs to sign in) ■ END status=passed duration=1610ms

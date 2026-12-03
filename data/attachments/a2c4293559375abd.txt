@@ -1,0 +1,3 @@
+2026-12-03T05:58:38.215Z [DEBUG] [bugsnag] Loaded!  @ https://shopify-assets.shopifycdn.com/shopifycloud/arrive-server/pay/vite-pay/assets/notifier-ssH62C3n.js:0:46037
+2026-12-03T05:58:38.261Z [ERROR] Provider's accounts list is empty.  @ https://sauce-demo.myshopify.com/account/login:0:0
+2026-12-03T05:58:38.469Z [LOG] recaptchacompat disabled  @ https://js.hcaptcha.com/1/api.js?render=explicit&recaptchacompat=off&onload=__shopify_hcap_load_4bg0dmet:3:702010

@@ -1,1 +1,1 @@
-{"reportName":"Sauce Demo – E2E Quality Report","testRuns":[],"statistic":{"failed":10,"broken":0,"skipped":6,"passed":41,"unknown":0,"total":57},"time":{"start":1796172503128,"stop":1796172575731,"duration":72603,"minDuration":0,"maxDuration":6663,"sumDuration":108649}}
+{"reportName":"Sauce Demo – E2E Quality Report","testRuns":[],"statistic":{"failed":8,"broken":0,"skipped":6,"passed":43,"unknown":0,"total":57},"time":{"start":1796277509415,"stop":1796277603798,"duration":94383,"minDuration":1,"maxDuration":10028,"sumDuration":150433}}

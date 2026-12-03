@@ -1,0 +1,48 @@
+2026-12-03T05:59:01.454Z [INFO ] (Checkout › Pay now with an empty form lists every required field) ▶ START "Pay now with an empty form lists every required field" (attempt 1, worker 0)
+2026-12-03T05:59:01.654Z [INFO ] (Checkout › Pay now with an empty form lists every required field:api) GET /products/grey-jacket.js -> 200 in 168ms
+2026-12-03T05:59:02.054Z [INFO ] (Checkout › Pay now with an empty form lists every required field:api) POST /cart/add.js -> 200 in 395ms
+2026-12-03T05:59:02.172Z [INFO ] (Checkout › Pay now with an empty form lists every required field:api) GET /products/striped-top.js -> 200 in 111ms
+2026-12-03T05:59:02.511Z [INFO ] (Checkout › Pay now with an empty form lists every required field:api) POST /cart/add.js -> 200 in 335ms
+2026-12-03T05:59:02.514Z [INFO ] (Checkout › Pay now with an empty form lists every required field) Navigating to https://sauce-demo.myshopify.com/cart
+2026-12-03T05:59:03.043Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-03T05:59:03.047Z [DEBUG] (Checkout › Pay now with an empty form lists every required field) Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/cart"
+    }
+2026-12-03T05:59:03.281Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-03T05:59:03.287Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-03T05:59:03.386Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:03.475Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:03.573Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:03.607Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:05.459Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://error-analytics-sessions-production.shopifysvc.com/observeonly (net::ERR_ABORTED)
+2026-12-03T05:59:06.208Z [WARN ] (Checkout › Pay now with an empty form lists every required field:network) HTTP 401 GET https://sauce-demo.myshopify.com/private_access_tokens?id=6ef3abdc54a44bf2c501803e3911b8d7&checkout_type=c1
+2026-12-03T05:59:06.209Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:console) console.error: Failed to load resource: the server responded with a status of 401 ()
+2026-12-03T05:59:06.292Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: GET https://sauce-demo.myshopify.com/private_access_tokens?id=6ef3abdc54a44bf2c501803e3911b8d7&checkout_type=c1 (net::ERR_ABORTED)
+2026-12-03T05:59:06.368Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-03T05:59:06.393Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:06.958Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:07.238Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:07.438Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:08.082Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:08.180Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:08.230Z [INFO ] (Checkout › Pay now with an empty form lists every required field) DATA checkout.fieldErrors
+    [
+      "Enter an email",
+      "Enter a last name",
+      "Enter an address",
+      "Enter a city",
+      "Enter a ZIP / postal code",
+      "Enter a card number",
+      "Enter a valid expiration date",
+      "Enter the CVV or security code on your card",
+      "Enter your name exactly as it’s written on your card"
+    ]
+2026-12-03T05:59:08.276Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-03T05:59:08.938Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: GET https://checkout.pci.shopifyinc.com/build/f128f5f/number-ltr.html?identifier=&locationURL= (net::ERR_ABORTED)
+2026-12-03T05:59:08.941Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: GET https://checkout.pci.shopifyinc.com/build/f128f5f/expiry-ltr.html?identifier=&locationURL= (net::ERR_ABORTED)
+2026-12-03T05:59:08.942Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: GET https://checkout.pci.shopifyinc.com/build/f128f5f/verification_value-ltr.html?identifier=&locationURL= (net::ERR_ABORTED)
+2026-12-03T05:59:08.942Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: GET https://checkout.pci.shopifyinc.com/build/f128f5f/issue_date-ltr.html?identifier=&locationURL= (net::ERR_ABORTED)
+2026-12-03T05:59:08.950Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: GET https://checkout.pci.shopifyinc.com/build/f128f5f/issue_number-ltr.html?identifier=&locationURL= (net::ERR_ABORTED)
+2026-12-03T05:59:08.950Z [DEBUG] (Checkout › Pay now with an empty form lists every required field:network) Request failed: GET https://checkout.pci.shopifyinc.com/build/f128f5f/name-ltr.html?identifier=&locationURL= (net::ERR_ABORTED)
+2026-12-03T05:59:10.126Z [INFO ] (Checkout › Pay now with an empty form lists every required field) ■ END status=passed duration=8672ms

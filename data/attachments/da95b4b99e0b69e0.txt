@@ -1,3 +1,0 @@
-2026-12-02T00:49:07.755Z [INFO ] (Product details › Product page shows correct title and price for Striped top) ▶ START "Product page shows correct title and price for Striped top" (attempt 2, worker 12)
-2026-12-02T00:49:07.856Z [INFO ] (Product details › Product page shows correct title and price for Striped top:api) GET /products/striped-top.js -> 429 in 80ms
-2026-12-02T00:49:07.953Z [INFO ] (Product details › Product page shows correct title and price for Striped top) ■ END status=failed duration=198ms
