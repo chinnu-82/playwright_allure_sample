@@ -1,0 +1,29 @@
+{
+  "total": 89,
+  "firstParty": 57,
+  "apiCalls": 7,
+  "failed": 8,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 109,
+  "p95Ms": 257,
+  "slowestUrl": "376ms https://ps.eyeota.net/match?bid=d9gd6vu&uid=83f7a989a55219c95c980d7ccb1edafe&gdpr=0&gdpr_consent=",
+  "byResourceType": {
+    "document": 2,
+    "other": 23,
+    "stylesheet": 1,
+    "script": 26,
+    "image": 22,
+    "ping": 5,
+    "fetch": 8,
+    "xhr": 2
+  },
+  "byStatus": {
+    "200": 71,
+    "204": 1,
+    "301": 1,
+    "302": 11,
+    "failed": 3,
+    "pending": 2
+  }
+}
