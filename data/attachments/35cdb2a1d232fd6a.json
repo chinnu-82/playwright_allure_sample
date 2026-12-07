@@ -1,0 +1,31 @@
+{
+  "total": 176,
+  "firstParty": 36,
+  "apiCalls": 5,
+  "failed": 6,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 130,
+  "p95Ms": 240,
+  "slowestUrl": "315ms https://error-analytics-sessions-production.shopifysvc.com/",
+  "byResourceType": {
+    "document": 6,
+    "other": 7,
+    "stylesheet": 4,
+    "script": 129,
+    "image": 8,
+    "ping": 3,
+    "fetch": 14,
+    "font": 3,
+    "xhr": 2
+  },
+  "byStatus": {
+    "200": 164,
+    "202": 1,
+    "204": 1,
+    "301": 1,
+    "302": 1,
+    "failed": 2,
+    "pending": 6
+  }
+}

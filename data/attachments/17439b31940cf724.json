@@ -1,0 +1,28 @@
+{
+  "total": 99,
+  "firstParty": 76,
+  "apiCalls": 8,
+  "failed": 10,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 64,
+  "p95Ms": 165,
+  "slowestUrl": "276ms https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch",
+  "byResourceType": {
+    "document": 4,
+    "other": 11,
+    "stylesheet": 2,
+    "script": 43,
+    "image": 23,
+    "ping": 6,
+    "fetch": 10
+  },
+  "byStatus": {
+    "200": 85,
+    "204": 2,
+    "301": 2,
+    "302": 1,
+    "failed": 4,
+    "pending": 5
+  }
+}

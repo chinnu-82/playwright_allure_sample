@@ -1,0 +1,29 @@
+{
+  "total": 174,
+  "firstParty": 129,
+  "apiCalls": 13,
+  "failed": 12,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 62,
+  "p95Ms": 210,
+  "slowestUrl": "526ms https://d.adroll.com/pixel/RLFWQFGQMZC2ZEMERYUQ34/GKTPKTIEIVDXDB73OLEF43?af0=99354fe7&adroll_fpc=0d257ea17af654fd8961983eb4c054d4-1796666382084&pv=90629632510.84169&arrfrr=https%3A%2F%2Fsauce-demo.myshopify.com%2Fproducts%2Fgrey-jacket&cookie=&adroll_s_ref=&keyw=&p0=855&adroll_version=1.0",
+  "byResourceType": {
+    "document": 4,
+    "other": 63,
+    "stylesheet": 2,
+    "script": 49,
+    "image": 30,
+    "ping": 9,
+    "fetch": 13,
+    "xhr": 4
+  },
+  "byStatus": {
+    "200": 151,
+    "204": 2,
+    "301": 2,
+    "302": 12,
+    "failed": 4,
+    "pending": 3
+  }
+}

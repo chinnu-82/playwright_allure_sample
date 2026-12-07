@@ -1,0 +1,27 @@
+{
+  "total": 43,
+  "firstParty": 34,
+  "apiCalls": 4,
+  "failed": 5,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 102,
+  "p95Ms": 204,
+  "slowestUrl": "257ms https://www.marinsoftware.com/",
+  "byResourceType": {
+    "document": 2,
+    "other": 3,
+    "stylesheet": 1,
+    "script": 19,
+    "image": 10,
+    "ping": 3,
+    "fetch": 5
+  },
+  "byStatus": {
+    "200": 38,
+    "204": 1,
+    "301": 1,
+    "failed": 2,
+    "pending": 1
+  }
+}

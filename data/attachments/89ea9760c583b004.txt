@@ -1,5 +1,0 @@
-2026-12-04T06:39:52.756Z [INFO ] (Checkout › An invalid discount code is rejected) ▶ START "An invalid discount code is rejected" (attempt 1, worker 0)
-2026-12-04T06:39:52.871Z [INFO ] (Checkout › An invalid discount code is rejected:api) GET /products/grey-jacket.js -> 200 in 109ms
-2026-12-04T06:39:53.312Z [INFO ] (Checkout › An invalid discount code is rejected:api) POST /cart/add.js -> 200 in 438ms
-2026-12-04T06:39:53.340Z [INFO ] (Checkout › An invalid discount code is rejected:api) GET /products/striped-top.js -> 429 in 24ms
-2026-12-04T06:39:53.425Z [INFO ] (Checkout › An invalid discount code is rejected) ■ END status=failed duration=669ms
