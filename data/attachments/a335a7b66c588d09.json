@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1,
+    "method": "GET",
+    "url": "https://sauce-demo.myshopify.com/pages/shipping",
+    "resourceType": "document",
+    "firstParty": true,
+    "startedAt": "2026-12-08T17:32:07.681Z",
+    "outcome": "http-error",
+    "status": 404,
+    "statusText": "",
+    "durationMs": 161.9
+  },
+  {
+    "id": 18,
+    "method": "GET",
+    "url": "https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js",
+    "resourceType": "script",
+    "firstParty": false,
+    "startedAt": "2026-12-08T17:32:07.929Z",
+    "outcome": "failed",
+    "failure": "net::ERR_BLOCKED_BY_ORB",
+    "durationMs": 188
+  },
+  {
+    "id": 25,
+    "method": "POST",
+    "url": "https://sauce-demo.myshopify.com/api/collect",
+    "resourceType": "fetch",
+    "firstParty": true,
+    "startedAt": "2026-12-08T17:32:08.064Z",
+    "outcome": "failed",
+    "requestHeaders": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://sauce-demo.myshopify.com/pages/shipping",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Safari/537.36",
+      "sec-ch-ua": "\"HeadlessChrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "content-type": "application/json",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "en-GB,en;q=0.9"
+    },
+    "requestBody": "{\"v\":1,\"s\":{\"wd\":true,\"ua\":false,\"cf\":true,\"be\":true,\"nm\":false,\"nc\":false,\"ka\":false,\"sa\":false,\"ta\":false,\"pt\":false,\"mp\":false,\"sd\":false},\"l\":\"2.8.0\"}",
+    "status": 204,
+    "statusText": "",
+    "responseHeaders": {
+      "x-request-id": "f6c6f5d6-76f3-424b-af14-72310ac602ea-1796751128",
+      "cf-cache-status": "DYNAMIC",
+      "x-dc": "gcp-us-east1",
+      "x-permitted-cross-domain-policies": "none",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=kX1DtHVqh8K5oyKy5z2TR6dG8RkqcwZUFsqhilwaTjvTODLkIwMJEWj0Tq%2FsY2F1gfbruR5YGmg41g4%2BoyGIBanAzK2R69KEVmrD%2BlGb3bNrjRJCZ6i%2BGEP8xBJrT8OXHUvSwot3RJsd%2Fg%3D%3D\"}]}",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "server-timing": "cfExtPri",
+      "date": "Tue, 08 Dec 2026 17:32:08 GMT",
+      "priority": "u=1,i",
+      "cache-control": "no-store",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+      "x-download-options": "noopen",
+      "cf-ray": "a66d81f669ffc119-IAD",
+      "x-xss-protection": "1; mode=block",
+      "server": "cloudflare"
+    },
+    "failure": "net::ERR_ABORTED",
+    "durationMs": 240.2,
+    "responseBody": "<body unavailable (redirect or page closed)>"
+  },
+  {
+    "id": 28,
+    "method": "GET",
+    "url": "https://www.marinsoftware.com/",
+    "resourceType": "script",
+    "firstParty": false,
+    "startedAt": "2026-12-08T17:32:08.117Z",
+    "outcome": "failed",
+    "failure": "net::ERR_BLOCKED_BY_ORB",
+    "durationMs": 207
+  }
+]

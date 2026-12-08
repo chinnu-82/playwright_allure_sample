@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verifying your connection...</title>
+
+    <style type="text/css">
+        *{box-sizing:border-box;margin:0;padding:0}html{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:#FFF;font-size:62.5%;color:#303030;min-height:100%}body{padding:0;margin:0;line-height:2.7rem}a{color:#303030;border-bottom:1px solid #303030;text-decoration:none;padding-bottom:1rem;transition:border-color 0.2s ease-in}svg{width:40%}a:hover{border-bottom-color:#A9A9A9}h1{font-weight:400;margin:0 0 1.4rem 0}p{font-size:1.5rem;margin:0}.page{padding:4rem 3.5rem;margin:0;display:flex;min-height:100vh;flex-direction:column}.text-container--main{flex:1;display:flex;align-items:start;margin-bottom:1.6rem;margin:auto}.action{border:1px solid #A9A9A9;padding:1.2rem 2.5rem;border-radius:6px;text-decoration:none;margin-top:1.6rem;display:inline-block;font-size:1.5rem;transition:border-color 0.2s ease-in}.action:hover{border-color:#000}@media all and (min-width:500px){.text-container--main{align-items:start}.page{padding:7.5rem 10.5rem}}
+    </style>
+<meta http-equiv="refresh" content="360"></head>
+
+<body>
+  <div class="page">
+    <div class="text-container text-container--main">
+      <div>
+        <h1 data-i18n="content-title">Your connection needs to be verified before you can proceed</h1>
+        <div class="cf-injected-html"><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'b',cH: 'CgLji28Ghkf0HFjg7saL1rKMc_qfwysRWDRGVmKSTYBHeXtkBg5MgdzsRgIipkWl-EneVIhQd_F9jKyv51pT9H7lBJ6-CmBJRputtre-Yxsgs2Sa5ATVfdxMi2fq7gHw',cITimeS: '1796751096',cRay: 'a66d81318b8fd7de',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/products/striped-top.js?__cf_chl_tk=CsXQNIGXKnKZyaRleD6WYz4cGe4mBXc1CrjA3M9NalRHLs5XaY0mRVhMjCz3txpLbkU5AAFYsdKsXRtN-h2d-NMyxkxzMufLh8CO2dKti9SRktri_PS1dUBKCL7DpUbSo8aSQmcxDNCvx9cgLBFjMSWxIHMFcM1D_Zdq",cvId: '3',cZone: 'sauce-demo.myshopify.com',fa:"/products/striped-top.js?__cf_chl_f_tk=CsXQNIGXKnKZyaRleD6WYz4cGe4mBXc1CrjA3M9NalRHLs5XaY0mRVhMjCz3txpLbkU5AAFYsdKsXRtN-h2d-NMyxkxzMufLh8CO2dKti9SRktri_PS1dUBKCL7DpUbSo8aSQmcxDNCvx9cgLBFjMSWxIHMFcM1D_Zdq",md: 'Ctt0Tu2ilqxscK_M_fGxWpo6UCatwewkQYOx-6GQ2DdTJDlJpeafZWEdwit5rcs-MzzdZMQhTBrkJKNu8AGyVz_g_bkIeAR7xrwSSpUGQQ01fIRL4As4O6Ujo4inPekszymZmBZigePT2e-lRhHT_zWcE64L8p-OhyAu--d523ZJBOzMu6wDye_mKwl0taJeH-6TXhkXvhl9WIP-yDs9QD8ZMBa736OEOhptfgKjrJL3H0825sisapNVV-v3xD5Ye4su0JgZpMi3lq65SUA5AwjPppJ3jlN3-ylppxMIzwTQ0eMkDvRJg5m9TwGggM1UFHdl_6g4DFO4BorlIqA796WO5zJU8qUNbwWdfO1D49IKAVvSs9CEPbxGRZCzyrK8ppUrDG3YScuFvt-dxlNHVFPkSMMUcI47t5SMux-7vsUrIfjjLgvzBOCjqM1twIgQdPHPXM550D7nxCZlxowKdlXwHfIXuWRZR0dXdhf_MiMpS0YIg8SZSqKnO0yznYoSPQ5V6mJiwwaCG15G2l0rO9y_XiS5IGXzsrfpFiXJ3yzYT39PnVlUlKObW9Y0xh4oL2MgChIx6fdxtG8o_RHZqpGOIa0LczpmL0iL6gxDTxkgtCLByTHcFvN_cYgnOENfV9vime_aUPbWJMaH3Uwx-QX4u_ho6Gnkyv5rWv6twHsjwE143h27n6ObWQwuSUAdULoH3azxomZ8anY09akWgJZSblLtaymYI7RcVw',mdrd: 'CiIrzvuVEMVtqb6OR-z4KP7eO0jWz7e1WFBk66DQK0HAoSS3k3sw3h8rjDhzKe_ZtaDulCPslgMWWmMeoj_kGFQg-pNTQSthzf5Q_WJUMvm9cSX7VmtHl7mdzc-SWWARkg-GozBUI-pCcg2XpK07QM_s68qjMtPoS8f3lweouhtVopajHeCk8AVJ6kGU_lHjq5ryQI7CrAKh2pFp93YPqsaQV_pOpROF5Lu8Xyw48WgwKlFDFzwSuNSuoaC6Zrlna1VWZbWZ88NiKiZVS9kiGStwi0BB9YwhvRfJTBHEnwO3uxBlsW5mYOjgVb2j1fst4MvbDDd4dS4jqJ6wzaq1ifNL5zt4bj8ZvQArg-jvd4MYb21cCyiEqQr_-RcyRhURoTMZHNnMUMM8vLvCLRoN0MOFOq9woGAXF_VZV5K1t1QmdietFQWV9AU2bfuGxdibFvzF6uE8A62IXF2iUC-V4rLjdTt6XYTxCAy7n8o_B4jX0e7jn79NAf7jz1ePdWjLExwFj93WsR_54dgKuUiCGL8I8A',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=a66d81318b8fd7de';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/products/striped-top.js?__cf_chl_rt_tk=CsXQNIGXKnKZyaRleD6WYz4cGe4mBXc1CrjA3M9NalRHLs5XaY0mRVhMjCz3txpLbkU5AAFYsdKsXRtN-h2d-NMyxkxzMufLh8CO2dKti9SRktri_PS1dUBKCL7DpUbSo8aSQmcxDNCvx9cgLBFjMSWxIHMFcM1D_Zdq"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    var t = {
+  "bg": {
+    "content-title": "Връзката Ви трябва да се провери, преди да продължите",
+    "title": "Проверка на връзката Ви..."
+  },
+  "bn": {
+    "content-title": "এগোনোর আগে আপনার সংযোগ যাচাই করতে হবে",
+    "title": "আপনার সংযোগ যাচাই করা হচ্ছে

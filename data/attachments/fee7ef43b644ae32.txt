@@ -1,0 +1,2 @@
+2026-12-08T17:32:07.114Z [INFO ] (Allure feature showcase › Result statuses › SKIPPED: runs on WebKit only) ▶ START "SKIPPED: runs on WebKit only" (attempt 1, worker 17)
+2026-12-08T17:32:07.126Z [INFO ] (Allure feature showcase › Result statuses › SKIPPED: runs on WebKit only) ■ END status=skipped duration=12ms

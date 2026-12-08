@@ -1,0 +1,27 @@
+{
+  "total": 320,
+  "firstParty": 286,
+  "apiCalls": 4,
+  "failed": 6,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 22,
+  "p95Ms": 78,
+  "slowestUrl": "295ms https://sauce-demo.myshopify.com/search?q=zzqx-no-such-product&type=product",
+  "byResourceType": {
+    "document": 2,
+    "other": 257,
+    "stylesheet": 1,
+    "script": 26,
+    "image": 21,
+    "ping": 6,
+    "fetch": 7
+  },
+  "byStatus": {
+    "200": 305,
+    "204": 1,
+    "301": 1,
+    "302": 11,
+    "failed": 2
+  }
+}
