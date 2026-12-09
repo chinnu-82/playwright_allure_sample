@@ -1,2 +1,0 @@
-2026-12-08T17:30:44.603Z [ERROR] Provider's accounts list is empty.  @ https://sauce-demo.myshopify.com/account/login:0:0
-2026-12-08T17:30:44.788Z [DEBUG] [bugsnag] Loaded!  @ https://shopify-assets.shopifycdn.com/shopifycloud/arrive-server/pay/vite-pay/assets/notifier-DYakOuJT.js:0:46037

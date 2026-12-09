@@ -1,3 +1,0 @@
-2026-12-08T17:32:00.288Z [LOG] [demo] storefront booted
-2026-12-08T17:32:00.288Z [WARNING] [demo] deprecated API used by a theme script
-2026-12-08T17:32:00.289Z [ERROR] [demo] recommendation widget failed to load
