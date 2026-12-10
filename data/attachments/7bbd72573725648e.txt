@@ -1,0 +1,17 @@
+2026-12-10T21:42:38.662Z [ERROR] Provider's accounts list is empty.  @ https://sauce-demo.myshopify.com/account/login:0:0
+2026-12-10T21:42:38.971Z [LOG] recaptchacompat disabled  @ https://js.hcaptcha.com/1/api.js?render=explicit&recaptchacompat=off&onload=__shopify_hcap_load_msmlrk2m:3:729255
+2026-12-10T21:42:39.063Z [DEBUG] [bugsnag] Loaded!  @ https://shopify-assets.shopifycdn.com/shopifycloud/arrive-server/pay/vite-pay/assets/notifier-DYakOuJT.js:0:46037
+2026-12-10T21:42:39.853Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://pay.shopify.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_7VPS87lq.esm.js:0:0
+2026-12-10T21:42:39.853Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://pay.shopify.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_7VPS87lq.esm.js:0:0
+2026-12-10T21:42:39.982Z [ERROR] Failed to load resource: the server responded with a status of 403 ()  @ https://shop.app/pay/authentication/login/check?email=admin%40example.com%27%20OR%20%271%27%3D%271&analytics_trace_id=865624b5-76bc-4276-b860-8e2a2f866922:0:0
+2026-12-10T21:42:40.657Z [ENDGROUP] EvalError
+    at https://newassets.hcaptcha.com/c/c4233999257f96391bce90cfd9aba7ff35d00d23689171fee8951f38b413ccb6/hsw.js:2:1680360
+    at Rd (https://newassets.hcaptcha.com/c/c4233999257f96391bce90cfd9aba7ff35d00d23689171fee8951f38b413ccb6/hsw.js:2:1591844)
+    at Vb (https://newassets.hcaptcha.com/c/c4233999257f96391bce90cfd9aba7ff35d00d23689171fee8951f38b413ccb6/hsw.js:2:1680314)
+    at wasm://wasm/00453f1a:wasm-function[839]:0x9350c
+    at wasm://wasm/00453f1a:wasm-function[845]:0x9491e
+    at wasm://wasm/00453f1a:wasm-function[200]:0x5682
+    at wasm://wasm/00453f1a:wasm-function[831]:0x912a3
+    at wasm://wasm/00453f1a:wasm-function[795]:0x794b1
+    at wasm://wasm/00453f1a:wasm-function[459]:0x3591d
+    at wasm://wasm/00453f1a:wasm-function[777]:0x70ca0  @ https://newassets.hcaptcha.com/c/c4233999257f96391bce90cfd9aba7ff35d00d23689171fee8951f38b413ccb6/hsw.js:1:1696269
