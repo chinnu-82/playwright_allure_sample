@@ -1,0 +1,11 @@
+2026-12-11T22:42:57.860Z [INFO ] (Customer login › Browser validation flags malformed email "plainaddress") ▶ START "Browser validation flags malformed email "plainaddress"" (attempt 1, worker 0)
+2026-12-11T22:42:57.875Z [INFO ] (Customer login › Browser validation flags malformed email "plainaddress") Navigating to https://sauce-demo.myshopify.com/account/login
+2026-12-11T22:42:58.359Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-11T22:42:58.481Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-11T22:42:58.481Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress") Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2026-12-11T22:42:58.605Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-11T22:42:58.740Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-11T22:42:58.801Z [INFO ] (Customer login › Browser validation flags malformed email "plainaddress") ■ END status=passed duration=941ms

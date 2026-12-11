@@ -1,0 +1,11 @@
+2026-12-11T22:43:00.191Z [INFO ] (Customer login › Browser validation flags malformed email "user name@example.com") ▶ START "Browser validation flags malformed email "user name@example.com"" (attempt 1, worker 1)
+2026-12-11T22:43:00.200Z [INFO ] (Customer login › Browser validation flags malformed email "user name@example.com") Navigating to https://sauce-demo.myshopify.com/account/login
+2026-12-11T22:43:00.713Z [DEBUG] (Customer login › Browser validation flags malformed email "user name@example.com":network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-11T22:43:00.857Z [DEBUG] (Customer login › Browser validation flags malformed email "user name@example.com") Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2026-12-11T22:43:00.990Z [DEBUG] (Customer login › Browser validation flags malformed email "user name@example.com":network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-11T22:43:00.990Z [DEBUG] (Customer login › Browser validation flags malformed email "user name@example.com":network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-11T22:43:01.175Z [DEBUG] (Customer login › Browser validation flags malformed email "user name@example.com":network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-11T22:43:01.312Z [INFO ] (Customer login › Browser validation flags malformed email "user name@example.com") ■ END status=passed duration=1121ms
