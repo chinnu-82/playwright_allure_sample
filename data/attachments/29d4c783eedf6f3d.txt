@@ -1,0 +1,18 @@
+2026-12-15T00:00:48.531Z [ERROR] Provider's accounts list is empty.  @ https://sauce-demo.myshopify.com/account/login:0:0
+2026-12-15T00:00:48.821Z [LOG] recaptchacompat disabled  @ https://js.hcaptcha.com/1/api.js?render=explicit&recaptchacompat=off&onload=__shopify_hcap_load_2acurg52:3:729622
+2026-12-15T00:00:48.891Z [DEBUG] [bugsnag] Loaded!  @ https://shopify-assets.shopifycdn.com/shopifycloud/arrive-server/pay/vite-pay/assets/notifier-DYakOuJT.js:0:46037
+2026-12-15T00:00:49.357Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://pay.shopify.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_7VPS87lq.esm.js:0:0
+2026-12-15T00:00:49.357Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://pay.shopify.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_7VPS87lq.esm.js:0:0
+2026-12-15T00:00:49.551Z [ERROR] Failed to load resource: the server responded with a status of 404 ()  @ https://shop.app/pay/authentication/login/check?email=unknown.user%40example.com&analytics_trace_id=81e8a5c2-b3a5-4e7a-9239-24398678d7d4:0:0
+2026-12-15T00:00:50.029Z [ENDGROUP] EvalError
+    at https://newassets.hcaptcha.com/c/196c0b46e52ab4255507e8d856880495c4b0880493df5b117d1456dbdb193276/hsw.js:2:1625105
+    at V (https://newassets.hcaptcha.com/c/196c0b46e52ab4255507e8d856880495c4b0880493df5b117d1456dbdb193276/hsw.js:2:19598)
+    at Ib (https://newassets.hcaptcha.com/c/196c0b46e52ab4255507e8d856880495c4b0880493df5b117d1456dbdb193276/hsw.js:2:1625058)
+    at wasm://wasm/00421302:wasm-function[362]:0x2ff33
+    at wasm://wasm/00421302:wasm-function[1002]:0xce44e
+    at wasm://wasm/00421302:wasm-function[518]:0x5bfc6
+    at wasm://wasm/00421302:wasm-function[613]:0x75fb1
+    at wasm://wasm/00421302:wasm-function[342]:0x2956e
+    at wasm://wasm/00421302:wasm-function[399]:0x42866
+    at wasm://wasm/00421302:wasm-function[274]:0x18aef  @ https://newassets.hcaptcha.com/c/196c0b46e52ab4255507e8d856880495c4b0880493df5b117d1456dbdb193276/hsw.js:1:1625557
+2026-12-15T00:00:50.077Z [WARNING] [.WebGL-0x14c401bc3600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels  @ https://newassets.hcaptcha.com/captcha/v1/503f4f7641b914c6257bae6bf1768fff4e5b999b/static/hcaptcha.html#frame=challenge&id=05gi0hjofu08&host=sauce-demo.myshopify.com&sentry=true&recaptchacompat=off&custom=false&hl=en&tplinks=on&andint=off&clientOptions=%7B%22sentry%22%3Atrue%2C%22reportapi%22%3A%22https%3A%2F%2Faccounts.hcaptcha.com%22%2C%22recaptchacompat%22%3A%22off%22%2C%22custom%22%3Afalse%2C%22hl%22%3A%22en-GB%22%2C%22tplinks%22%3A%22on%22%2C%22andint%22%3A%22off%22%2C%22pat%22%3A%22on%22%2C%22pstissuer%22%3A%22https%3A%2F%2Fpst-issuer.hcaptcha.com%22%2C%22endpoint%22%3A%22https%3A%2F%2Fapi.hcaptcha.com%22%2C%22theme%22%3A%22light%22%2C%22size%22%3A%22normal%22%2C%22confirm-nav%22%3Afalse%7D&pstissuer=https%3A%2F%2Fpst-issuer.hcaptcha.com&reportapi=https%3A%2F%2Faccounts.hcaptcha.com&sitekey=f06e6c50-85a8-45c8-87d0-21a2b65856fe&size=invisible&theme=light&origin=https%3A%2F%2Fsauce-demo.myshopify.com:0:0
