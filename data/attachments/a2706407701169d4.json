@@ -1,0 +1,26 @@
+{
+  "total": 42,
+  "firstParty": 33,
+  "apiCalls": 4,
+  "failed": 6,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 77,
+  "p95Ms": 195,
+  "slowestUrl": "197ms https://www.facebook.com/tr/?id=395560230629559&ev=PixelInitialized&dl=https%3A%2F%2Fsauce-demo.myshopify.com%2Fproducts%2Fnoir-jacket&rl=&if=false&v=1.1.1&a=fbds_js&ts=1797438757829",
+  "byResourceType": {
+    "document": 2,
+    "other": 3,
+    "stylesheet": 1,
+    "script": 19,
+    "image": 9,
+    "ping": 3,
+    "fetch": 5
+  },
+  "byStatus": {
+    "200": 38,
+    "204": 1,
+    "301": 1,
+    "failed": 2
+  }
+}

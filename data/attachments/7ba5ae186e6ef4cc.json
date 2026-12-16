@@ -1,0 +1,30 @@
+{
+  "total": 174,
+  "firstParty": 39,
+  "apiCalls": 5,
+  "failed": 6,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 101,
+  "p95Ms": 190,
+  "slowestUrl": "370ms https://monorail-edge.shopifysvc.com/v1/produce",
+  "byResourceType": {
+    "document": 5,
+    "other": 9,
+    "stylesheet": 4,
+    "script": 130,
+    "image": 8,
+    "ping": 3,
+    "fetch": 11,
+    "font": 3,
+    "xhr": 1
+  },
+  "byStatus": {
+    "200": 163,
+    "204": 1,
+    "301": 1,
+    "302": 3,
+    "failed": 2,
+    "pending": 4
+  }
+}

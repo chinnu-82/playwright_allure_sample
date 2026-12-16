@@ -1,0 +1,27 @@
+{
+  "total": 44,
+  "firstParty": 35,
+  "apiCalls": 4,
+  "failed": 6,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 67,
+  "p95Ms": 144,
+  "slowestUrl": "209ms https://www.facebook.com/tr/?id=395560230629559&ev=PixelInitialized&dl=https%3A%2F%2Fsauce-demo.myshopify.com%2F&rl=&if=false&v=1.1.1&a=fbds_js&ts=1797438773499",
+  "byResourceType": {
+    "document": 2,
+    "other": 4,
+    "stylesheet": 1,
+    "script": 19,
+    "image": 10,
+    "ping": 3,
+    "fetch": 5
+  },
+  "byStatus": {
+    "200": 39,
+    "204": 1,
+    "301": 1,
+    "failed": 2,
+    "pending": 1
+  }
+}
