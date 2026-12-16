@@ -1,0 +1,17 @@
+2026-12-16T01:47:00.801Z [LOG] recaptchacompat disabled  @ https://js.hcaptcha.com/1/api.js?render=explicit&recaptchacompat=off&onload=__shopify_hcap_load_krfru7th:3:729820
+2026-12-16T01:47:00.996Z [DEBUG] [bugsnag] Loaded!  @ https://shopify-assets.shopifycdn.com/shopifycloud/arrive-server/pay/vite-pay/assets/notifier-DYakOuJT.js:0:46037
+2026-12-16T01:47:02.103Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://pay.shopify.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_7VPS87lq.esm.js:0:0
+2026-12-16T01:47:02.103Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://pay.shopify.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_7VPS87lq.esm.js:0:0
+2026-12-16T01:47:02.313Z [ENDGROUP] EvalError
+    at https://newassets.hcaptcha.com/c/5399b0b28959ae6fcca4123274f500ff9e29abf79db571d224aa0f2463043fa7/hsw.js:2:1646631
+    at Vi (https://newassets.hcaptcha.com/c/5399b0b28959ae6fcca4123274f500ff9e29abf79db571d224aa0f2463043fa7/hsw.js:2:1541359)
+    at cc (https://newassets.hcaptcha.com/c/5399b0b28959ae6fcca4123274f500ff9e29abf79db571d224aa0f2463043fa7/hsw.js:2:1646584)
+    at wasm://wasm/0043132a:wasm-function[920]:0xaa43b
+    at wasm://wasm/0043132a:wasm-function[905]:0xa16f5
+    at wasm://wasm/0043132a:wasm-function[908]:0xa238d
+    at wasm://wasm/0043132a:wasm-function[918]:0xa4572
+    at wasm://wasm/0043132a:wasm-function[706]:0x73f8a
+    at wasm://wasm/0043132a:wasm-function[336]:0x182e2
+    at wasm://wasm/0043132a:wasm-function[1224]:0xfc063  @ https://newassets.hcaptcha.com/c/5399b0b28959ae6fcca4123274f500ff9e29abf79db571d224aa0f2463043fa7/hsw.js:1:1636458
+2026-12-16T01:47:02.429Z [WARNING] [.WebGL-0x3ff400b40c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels  @ https://newassets.hcaptcha.com/captcha/v1/114a537285a21de4d3ddc48914d586aab8fcb098/static/hcaptcha.html#frame=challenge&id=0230hgx7npwa&host=sauce-demo.myshopify.com&sentry=true&recaptchacompat=off&custom=false&hl=en&tplinks=on&andint=off&clientOptions=%7B%22sentry%22%3Atrue%2C%22reportapi%22%3A%22https%3A%2F%2Faccounts.hcaptcha.com%22%2C%22recaptchacompat%22%3A%22off%22%2C%22custom%22%3Afalse%2C%22hl%22%3A%22en-GB%22%2C%22tplinks%22%3A%22on%22%2C%22andint%22%3A%22off%22%2C%22pat%22%3A%22on%22%2C%22pstissuer%22%3A%22https%3A%2F%2Fpst-issuer.hcaptcha.com%22%2C%22endpoint%22%3A%22https%3A%2F%2Fapi.hcaptcha.com%22%2C%22theme%22%3A%22light%22%2C%22size%22%3A%22normal%22%2C%22confirm-nav%22%3Afalse%7D&pstissuer=https%3A%2F%2Fpst-issuer.hcaptcha.com&reportapi=https%3A%2F%2Faccounts.hcaptcha.com&sitekey=f06e6c50-85a8-45c8-87d0-21a2b65856fe&size=invisible&theme=light&origin=https%3A%2F%2Fsauce-demo.myshopify.com:0:0
+2026-12-16T01:47:02.432Z [ERROR] Failed to load resource: the server responded with a status of 403 ()  @ https://shop.app/pay/authentication/login/check?email=admin%40example.com%27%20OR%20%271%27%3D%271&analytics_trace_id=5a85d250-c00f-4aef-8e74-183c2f5b05dd:0:0

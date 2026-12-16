@@ -1,3 +1,0 @@
-2026-12-15T00:01:17.827Z [INFO ] (Checkout › An invalid discount code is rejected) ▶ START "An invalid discount code is rejected" (attempt 2, worker 2)
-2026-12-15T00:01:17.944Z [INFO ] (Checkout › An invalid discount code is rejected:api) GET /products/grey-jacket.js -> 429 in 94ms
-2026-12-15T00:01:18.040Z [INFO ] (Checkout › An invalid discount code is rejected) ■ END status=failed duration=213ms
