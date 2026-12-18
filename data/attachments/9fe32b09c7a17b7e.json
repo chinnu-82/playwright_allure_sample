@@ -1,0 +1,28 @@
+{
+  "total": 111,
+  "firstParty": 83,
+  "apiCalls": 8,
+  "failed": 12,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 41,
+  "p95Ms": 152,
+  "slowestUrl": "196ms https://sauce-demo.myshopify.com/search?type=product&q=jacket",
+  "byResourceType": {
+    "document": 4,
+    "other": 20,
+    "stylesheet": 2,
+    "script": 50,
+    "image": 19,
+    "ping": 6,
+    "fetch": 10
+  },
+  "byStatus": {
+    "200": 99,
+    "204": 2,
+    "301": 2,
+    "302": 2,
+    "failed": 4,
+    "pending": 2
+  }
+}

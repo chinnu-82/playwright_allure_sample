@@ -1,0 +1,13 @@
+2026-12-18T11:49:27.464Z [INFO ] (Customer login › Submitting an empty form keeps the customer signed out) ▶ START "Submitting an empty form keeps the customer signed out" (attempt 1, worker 1)
+2026-12-18T11:49:27.481Z [INFO ] (Customer login › Submitting an empty form keeps the customer signed out) Navigating to https://sauce-demo.myshopify.com/account/login
+2026-12-18T11:49:27.980Z [DEBUG] (Customer login › Submitting an empty form keeps the customer signed out:network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-18T11:49:28.043Z [DEBUG] (Customer login › Submitting an empty form keeps the customer signed out) Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2026-12-18T11:49:28.179Z [DEBUG] (Customer login › Submitting an empty form keeps the customer signed out:network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-18T11:49:28.185Z [DEBUG] (Customer login › Submitting an empty form keeps the customer signed out:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-18T11:49:28.340Z [DEBUG] (Customer login › Submitting an empty form keeps the customer signed out:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-18T11:49:28.399Z [DEBUG] (Customer login › Submitting an empty form keeps the customer signed out:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-18T11:49:28.432Z [DEBUG] (Customer login › Submitting an empty form keeps the customer signed out:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-18T11:49:28.433Z [INFO ] (Customer login › Submitting an empty form keeps the customer signed out) ■ END status=passed duration=969ms

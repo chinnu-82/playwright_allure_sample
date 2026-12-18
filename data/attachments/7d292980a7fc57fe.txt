@@ -1,0 +1,15 @@
+2026-12-18T11:49:27.934Z [LOG] recaptchacompat disabled  @ https://js.hcaptcha.com/1/api.js?render=explicit&recaptchacompat=off&onload=__shopify_hcap_load_r5058yro:3:748797
+2026-12-18T11:49:28.073Z [ERROR] Provider's accounts list is empty.  @ https://sauce-demo.myshopify.com/account/login:0:0
+2026-12-18T11:49:28.582Z [DEBUG] [bugsnag] Loaded!  @ https://shopify-assets.shopifycdn.com/shopifycloud/arrive-server/pay/vite-pay/assets/notifier-DYakOuJT.js:0:46037
+2026-12-18T11:49:29.170Z [ENDGROUP] EvalError
+    at https://newassets.hcaptcha.com/c/de9836592f6f7b199cc83a41f61db07da6169caa5e0aef5a34513e4cdfc9d638/hsw.js:2:1733317
+    at ahS (https://newassets.hcaptcha.com/c/de9836592f6f7b199cc83a41f61db07da6169caa5e0aef5a34513e4cdfc9d638/hsw.js:2:267)
+    at wb (https://newassets.hcaptcha.com/c/de9836592f6f7b199cc83a41f61db07da6169caa5e0aef5a34513e4cdfc9d638/hsw.js:2:1733270)
+    at wasm://wasm/0046fb0e:wasm-function[438]:0x31fab
+    at wasm://wasm/0046fb0e:wasm-function[237]:0x55ce
+    at wasm://wasm/0046fb0e:wasm-function[1194]:0xe45a1
+    at wasm://wasm/0046fb0e:wasm-function[756]:0x7b2f2
+    at wasm://wasm/0046fb0e:wasm-function[490]:0x3f383
+    at wasm://wasm/0046fb0e:wasm-function[445]:0x3302e
+    at wasm://wasm/0046fb0e:wasm-function[656]:0x637d5  @ https://newassets.hcaptcha.com/c/de9836592f6f7b199cc83a41f61db07da6169caa5e0aef5a34513e4cdfc9d638/hsw.js:1:1719624
+2026-12-18T11:49:29.197Z [WARNING] [.WebGL-0x296c03c48a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels  @ https://newassets.hcaptcha.com/captcha/v1/3efc02a977fdfd5acb6ebb5af4beef30a04d5dea/static/hcaptcha.html#frame=challenge&id=0q8tmpynboro&host=sauce-demo.myshopify.com&sentry=true&recaptchacompat=off&custom=false&hl=en&tplinks=on&andint=off&clientOptions=%7B%22sentry%22%3Atrue%2C%22reportapi%22%3A%22https%3A%2F%2Faccounts.hcaptcha.com%22%2C%22recaptchacompat%22%3A%22off%22%2C%22custom%22%3Afalse%2C%22hl%22%3A%22en-GB%22%2C%22tplinks%22%3A%22on%22%2C%22andint%22%3A%22off%22%2C%22pat%22%3A%22on%22%2C%22pstissuer%22%3A%22https%3A%2F%2Fpst-issuer.hcaptcha.com%22%2C%22endpoint%22%3A%22https%3A%2F%2Fapi.hcaptcha.com%22%2C%22theme%22%3A%22light%22%2C%22size%22%3A%22normal%22%2C%22confirm-nav%22%3Afalse%7D&pstissuer=https%3A%2F%2Fpst-issuer.hcaptcha.com&reportapi=https%3A%2F%2Faccounts.hcaptcha.com&sitekey=f06e6c50-85a8-45c8-87d0-21a2b65856fe&size=invisible&theme=light&origin=https%3A%2F%2Fsauce-demo.myshopify.com:0:0
