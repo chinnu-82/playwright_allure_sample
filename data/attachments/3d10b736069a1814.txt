@@ -1,0 +1,1 @@
+2026-12-21T13:55:05.187Z [INFO] Clear-Site-Data header on 'https://sauce-demo.myshopify.com/cart/change?line=1&quantity=0': Cleared data types: "prefetchCache", "prerenderCache".  @ https://sauce-demo.myshopify.com/cart:0:0

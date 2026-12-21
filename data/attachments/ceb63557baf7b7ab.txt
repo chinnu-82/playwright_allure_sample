@@ -1,0 +1,20 @@
+2026-12-21T13:54:38.484Z [ERROR] Provider's accounts list is empty.  @ https://sauce-demo.myshopify.com/account/login:0:0
+2026-12-21T13:54:38.692Z [DEBUG] [bugsnag] Loaded!  @ https://shopify-assets.shopifycdn.com/shopifycloud/arrive-server/pay/vite-pay/assets/notifier-DYakOuJT.js:0:46037
+2026-12-21T13:54:39.014Z [LOG] recaptchacompat disabled  @ https://js.hcaptcha.com/1/api.js?render=explicit&recaptchacompat=off&onload=__shopify_hcap_load_z36kfof5:3:748726
+2026-12-21T13:54:39.108Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://pay.shopify.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_BaXhdE5Z.esm.js:0:0
+2026-12-21T13:54:39.109Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://shop.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_BaXhdE5Z.esm.js:0:0
+2026-12-21T13:54:39.109Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://pay.shopify.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_BaXhdE5Z.esm.js:0:0
+2026-12-21T13:54:39.109Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://shop.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_BaXhdE5Z.esm.js:0:0
+2026-12-21T13:54:39.728Z [ERROR] Failed to load resource: the server responded with a status of 403 ()  @ https://shop.app/pay/authentication/login/check?email=admin%40example.com%27%20OR%20%271%27%3D%271&analytics_trace_id=3869bee8-88d9-41f6-8c52-7e75d890fe3f:0:0
+2026-12-21T13:54:40.864Z [ENDGROUP] EvalError
+    at https://newassets.hcaptcha.com/c/6e64407e79c0f2e4c1b127c76e296328be0665ce26bcd3d43e6d6666cd106d8b/hsw.js:2:1731618
+    at IS (https://newassets.hcaptcha.com/c/6e64407e79c0f2e4c1b127c76e296328be0665ce26bcd3d43e6d6666cd106d8b/hsw.js:2:1603085)
+    at Sa (https://newassets.hcaptcha.com/c/6e64407e79c0f2e4c1b127c76e296328be0665ce26bcd3d43e6d6666cd106d8b/hsw.js:2:1731573)
+    at wasm://wasm/0046ff06:wasm-function[881]:0xa91d0
+    at wasm://wasm/0046ff06:wasm-function[449]:0x41d99
+    at wasm://wasm/0046ff06:wasm-function[590]:0x5b7e3
+    at wasm://wasm/0046ff06:wasm-function[1028]:0xc86b9
+    at wasm://wasm/0046ff06:wasm-function[222]:0xb2e6
+    at wasm://wasm/0046ff06:wasm-function[293]:0x1c734
+    at wasm://wasm/0046ff06:wasm-function[877]:0xa8e38  @ https://newassets.hcaptcha.com/c/6e64407e79c0f2e4c1b127c76e296328be0665ce26bcd3d43e6d6666cd106d8b/hsw.js:1:1733366
+2026-12-21T13:54:40.970Z [WARNING] [.WebGL-0x3dbc00b44a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels  @ https://newassets.hcaptcha.com/captcha/v1/e13bf770dc0932d26d39f47d8c0ea332061c858c/static/hcaptcha.html#frame=challenge&id=0knux6c358wl&host=sauce-demo.myshopify.com&sentry=true&recaptchacompat=off&custom=false&hl=en&tplinks=on&andint=off&clientOptions=%7B%22sentry%22%3Atrue%2C%22reportapi%22%3A%22https%3A%2F%2Faccounts.hcaptcha.com%22%2C%22recaptchacompat%22%3A%22off%22%2C%22custom%22%3Afalse%2C%22hl%22%3A%22en-GB%22%2C%22tplinks%22%3A%22on%22%2C%22andint%22%3A%22off%22%2C%22pat%22%3A%22on%22%2C%22pstissuer%22%3A%22https%3A%2F%2Fpst-issuer.hcaptcha.com%22%2C%22endpoint%22%3A%22https%3A%2F%2Fapi.hcaptcha.com%22%2C%22theme%22%3A%22light%22%2C%22size%22%3A%22normal%22%2C%22confirm-nav%22%3Afalse%7D&pstissuer=https%3A%2F%2Fpst-issuer.hcaptcha.com&reportapi=https%3A%2F%2Faccounts.hcaptcha.com&sitekey=f06e6c50-85a8-45c8-87d0-21a2b65856fe&size=invisible&theme=light&origin=https%3A%2F%2Fsauce-demo.myshopify.com:0:0

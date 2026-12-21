@@ -1,0 +1,1 @@
+[WARN] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):network) HTTP 403 GET https://shop.app/pay/authentication/login/check?email=admin%40example.com%27%20OR%20%271%27%3D%271&analytics_trace_id=3869bee8-88d9-41f6-8c52-7e75d890fe3f

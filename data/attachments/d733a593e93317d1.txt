@@ -1,0 +1,1 @@
+[WARN] (Checkout › Pay now with an empty form lists every required field:network) HTTP 401 GET https://sauce-demo.myshopify.com/private_access_tokens?id=a2b891e81f41c9ac55dfdaff9e72fb8e&checkout_type=c1
