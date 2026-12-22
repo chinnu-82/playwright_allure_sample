@@ -1,0 +1,21 @@
+2026-12-22T13:15:51.625Z [INFO ] (Customer login › Invalid credentials do not authenticate the user (unknown user)) ▶ START "Invalid credentials do not authenticate the user (unknown user)" (attempt 1, worker 1)
+2026-12-22T13:15:51.643Z [INFO ] (Customer login › Invalid credentials do not authenticate the user (unknown user)) Navigating to https://sauce-demo.myshopify.com/account/login
+2026-12-22T13:15:51.943Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (unknown user):network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-22T13:15:52.193Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (unknown user):network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-22T13:15:52.209Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (unknown user)) Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2026-12-22T13:15:52.228Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (unknown user):network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-22T13:15:52.329Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (unknown user):network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-22T13:15:52.345Z [INFO ] (Customer login › Invalid credentials do not authenticate the user (unknown user)) DATA login.email
+    unknown.user@example.com
+2026-12-22T13:15:52.345Z [INFO ] (Customer login › Invalid credentials do not authenticate the user (unknown user)) DATA login.password
+    ***************
+2026-12-22T13:15:52.390Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (unknown user):network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-22T13:15:52.492Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (unknown user):console) console.error: Provider's accounts list is empty.
+2026-12-22T13:15:52.500Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (unknown user):network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-22T13:15:52.794Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (unknown user):network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-22T13:15:53.380Z [WARN ] (Customer login › Invalid credentials do not authenticate the user (unknown user):network) HTTP 403 GET https://shop.app/pay/authentication/login/check?email=unknown.user%40example.com&analytics_trace_id=729283b4-1c45-454d-8f2f-12131e904d34
+2026-12-22T13:15:53.380Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (unknown user):console) console.error: Failed to load resource: the server responded with a status of 403 ()
+2026-12-22T13:15:53.818Z [INFO ] (Customer login › Invalid credentials do not authenticate the user (unknown user)) ■ END status=passed duration=2193ms

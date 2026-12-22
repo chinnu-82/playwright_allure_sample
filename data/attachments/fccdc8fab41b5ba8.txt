@@ -1,1 +1,0 @@
-[WARN] (Customer login › Invalid credentials do not authenticate the user (unknown user):network) HTTP 404 GET https://shop.app/pay/authentication/login/check?email=unknown.user%40example.com&analytics_trace_id=fc4fa487-e098-40be-a51a-353cef8ba10e

@@ -1,1 +1,0 @@
-[WARN] (Customer login › Browser validation flags malformed email "user name@example.com":network) HTTP 403 GET https://shop.app/pay/authentication/login/check?email=user%20name%40example.com&analytics_trace_id=d0370d98-d591-4bec-bf63-78acfd5d5621
