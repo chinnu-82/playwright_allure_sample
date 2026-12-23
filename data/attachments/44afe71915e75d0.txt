@@ -1,3 +1,0 @@
-2026-12-22T13:15:50.696Z [DEBUG] [bugsnag] Loaded!  @ https://shopify-assets.shopifycdn.com/shopifycloud/arrive-server/pay/vite-pay/assets/notifier-Bqsq8y51JlDoaxSz.js:0:46045
-2026-12-22T13:15:51.002Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://pay.shopify.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_CZ-ijuUT.esm.js:0:0
-2026-12-22T13:15:51.002Z [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://shop.com') does not match the recipient window's origin ('https://shop.app').  @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_CZ-ijuUT.esm.js:0:0

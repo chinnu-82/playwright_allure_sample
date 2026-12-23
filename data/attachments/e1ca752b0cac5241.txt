@@ -1,0 +1,22 @@
+2026-12-23T12:56:01.261Z [INFO ] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt)) ▶ START "Invalid credentials do not authenticate the user (sql-injection attempt)" (attempt 1, worker 0)
+2026-12-23T12:56:01.274Z [INFO ] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt)) Navigating to https://sauce-demo.myshopify.com/account/login
+2026-12-23T12:56:01.674Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-23T12:56:01.699Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt)) Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2026-12-23T12:56:01.888Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-23T12:56:01.896Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-23T12:56:02.001Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-23T12:56:02.039Z [INFO ] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt)) DATA login.email
+    admin@example.com' OR '1'='1
+2026-12-23T12:56:02.039Z [INFO ] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt)) DATA login.password
+    ***********
+2026-12-23T12:56:02.140Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-23T12:56:02.169Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):console) console.error: Provider's accounts list is empty.
+2026-12-23T12:56:02.282Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-23T12:56:02.774Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-23T12:56:03.450Z [WARN ] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):network) HTTP 403 GET https://shop.app/pay/authentication/login/check?email=admin%40example.com%27%20OR%20%271%27%3D%271&analytics_trace_id=19eec114-3545-4871-8d44-61807f017e0d
+2026-12-23T12:56:03.450Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):console) console.error: Failed to load resource: the server responded with a status of 403 ()
+2026-12-23T12:56:04.261Z [DEBUG] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt):network) Request failed: GET https://5638bc7bd08b.w.hcaptcha.com/logo.png (net::ERR_ABORTED)
+2026-12-23T12:56:04.538Z [INFO ] (Customer login › Invalid credentials do not authenticate the user (sql-injection attempt)) ■ END status=passed duration=3277ms

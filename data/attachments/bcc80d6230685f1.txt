@@ -1,0 +1,15 @@
+2026-12-23T12:56:05.381Z [INFO ] (Customer login › Browser validation flags malformed email "plainaddress") ▶ START "Browser validation flags malformed email "plainaddress"" (attempt 1, worker 0)
+2026-12-23T12:56:05.388Z [INFO ] (Customer login › Browser validation flags malformed email "plainaddress") Navigating to https://sauce-demo.myshopify.com/account/login
+2026-12-23T12:56:05.912Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-23T12:56:06.053Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress") Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2026-12-23T12:56:06.079Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-23T12:56:06.083Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-23T12:56:06.190Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-23T12:56:06.334Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-23T12:56:06.348Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-23T12:56:06.559Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":console) console.error: Provider's accounts list is empty.
+2026-12-23T12:56:06.689Z [DEBUG] (Customer login › Browser validation flags malformed email "plainaddress":network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-23T12:56:06.725Z [INFO ] (Customer login › Browser validation flags malformed email "plainaddress") ■ END status=passed duration=1344ms

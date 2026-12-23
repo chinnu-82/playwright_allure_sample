@@ -1,0 +1,28 @@
+{
+  "total": 181,
+  "firstParty": 136,
+  "apiCalls": 10,
+  "failed": 14,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 38,
+  "p95Ms": 121,
+  "slowestUrl": "315ms https://sauce-demo.myshopify.com/web-pixels@0f83e33cw857f2f89p7f0f4c4am13274a4d/web-pixel-shopify-app-pixel@0541/sandbox/worker.modern.js",
+  "byResourceType": {
+    "document": 5,
+    "other": 64,
+    "stylesheet": 2,
+    "script": 53,
+    "image": 36,
+    "ping": 8,
+    "fetch": 13
+  },
+  "byStatus": {
+    "200": 158,
+    "204": 2,
+    "301": 4,
+    "302": 12,
+    "failed": 4,
+    "pending": 1
+  }
+}

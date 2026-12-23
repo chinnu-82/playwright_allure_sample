@@ -1,0 +1,1 @@
+[WARN] (Customer login › Invalid credentials do not authenticate the user (unknown user):network) HTTP 403 GET https://shop.app/pay/authentication/login/check?email=unknown.user%40example.com&analytics_trace_id=d9e093f0-a558-4dd8-b18b-8c3a01f30a4a
