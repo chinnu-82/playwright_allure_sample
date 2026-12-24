@@ -1,0 +1,32 @@
+{
+  "total": 211,
+  "firstParty": 42,
+  "apiCalls": 6,
+  "failed": 9,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 119,
+  "p95Ms": 221,
+  "slowestUrl": "1400ms https://84c8a524684e.w.hcaptcha.com/logo.png",
+  "byResourceType": {
+    "document": 6,
+    "other": 11,
+    "stylesheet": 4,
+    "script": 138,
+    "image": 21,
+    "ping": 3,
+    "fetch": 23,
+    "font": 3,
+    "xhr": 2
+  },
+  "byStatus": {
+    "200": 191,
+    "202": 1,
+    "204": 2,
+    "301": 1,
+    "302": 12,
+    "404": 1,
+    "failed": 2,
+    "pending": 1
+  }
+}

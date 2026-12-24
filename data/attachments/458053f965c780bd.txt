@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verifying your connection...</title>
+
+    <style type="text/css">
+        *{box-sizing:border-box;margin:0;padding:0}html{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:#FFF;font-size:62.5%;color:#303030;min-height:100%}body{padding:0;margin:0;line-height:2.7rem}a{color:#303030;border-bottom:1px solid #303030;text-decoration:none;padding-bottom:1rem;transition:border-color 0.2s ease-in}svg{width:40%}a:hover{border-bottom-color:#A9A9A9}h1{font-weight:400;margin:0 0 1.4rem 0}p{font-size:1.5rem;margin:0}.page{padding:4rem 3.5rem;margin:0;display:flex;min-height:100vh;flex-direction:column}.text-container--main{flex:1;display:flex;align-items:start;margin-bottom:1.6rem;margin:auto}.action{border:1px solid #A9A9A9;padding:1.2rem 2.5rem;border-radius:6px;text-decoration:none;margin-top:1.6rem;display:inline-block;font-size:1.5rem;transition:border-color 0.2s ease-in}.action:hover{border-color:#000}@media all and (min-width:500px){.text-container--main{align-items:start}.page{padding:7.5rem 10.5rem}}
+    </style>
+<meta http-equiv="refresh" content="360"></head>
+
+<body>
+  <div class="page">
+    <div class="text-container text-container--main">
+      <div>
+        <h1 data-i18n="content-title">Your connection needs to be verified before you can proceed</h1>
+        <div class="cf-injected-html"><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'ChxM-lULDXE8GFsffteSn8CnmG8aHshgQk4uCFSpCtbcxJYXDqJvwOSdRzx_rhu7vU_AFEtCJQPmLh_mbdU1IHcRxU-vFMHW2rUVezA0A7ALHHerekomwO_QaQkFXllS',cITimeS: '1798117276',cRay: 'a6efcb32bc44f500',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/products/bronze-sandals.js?__cf_chl_tk=CmRHfFFToz30PMy6i5GKz_AAG4hYaJVx5eYahKWaapts9FIqNN1Ae1MFr_mUD0sMZTcGLPnDk-b3dkfUP6_JqTFJZoKGOUuUkOiAofOH07sOFRlNboYFXPNKZSDRfk-OhAKL1phhcJPCXEsVT71_tIBJAUrgumcSQEeS7ChLR1U",cvId: '3',cZone: 'sauce-demo.myshopify.com',fa:"/products/bronze-sandals.js?__cf_chl_f_tk=CmRHfFFToz30PMy6i5GKz_AAG4hYaJVx5eYahKWaapts9FIqNN1Ae1MFr_mUD0sMZTcGLPnDk-b3dkfUP6_JqTFJZoKGOUuUkOiAofOH07sOFRlNboYFXPNKZSDRfk-OhAKL1phhcJPCXEsVT71_tIBJAUrgumcSQEeS7ChLR1U",md: 'Cip3tspH60jkwMfRhiAWM0zNlopo5MnFouPfqzL7lAnGS1Zcaj1H9m5WriSuK2ZncdxKiMkeE1mYfEf0_Dso-zXV-m4k0ez_miiHOXbxNCaSLyXgTX5UZntzhB4ZpK-_BcspwFbm859msLG7z05RURfYS1Wldth2NrB-OlgOyJy6QTlo4aAaXDNcMHjhs2WU_F8sXMH_4aRhnDcXx8msjamKMN_9-Ks89to2_1hfPs8pmdpuvXuPJQvhL3EeH7MQJB5ilgMU_nBbK2hJGRArw3ENOUfr9BDG4HN99k1VJuoPvs8jGo7u8YDsReRBs3kczJSh16Ez3h90hsgrtdDEzQDok8seoQHYAtvoO7fwuPrP1GX2Fv05rdLYDS3etMGKJna_4DC_O19DjV8p6BXqMKFkQ9Iv29PiHLydK00Jxq3HYLPnR7s1KkDL9lTXVr4KKE2zEf12vbV7VuW89uQ51omQF4VXhwDHoiEOMbUmVlnPKJ0x3GhkAbUBHW5J6AGpjskt7HcEqEGQ-2qMR2Bi318HxXZu4I3yU3iUHvyTOo7StTHgxObSLTX85ObquMLVYuAR2CkvBkxrHCGVidiShsUhIUguUa8kYha4BtdVNGAEtk7rR_Iv3EaurfO8KtvQyQn1MB-dBDp0Sj2w9HTNvZLsX80_10QbcnSrtmk4mKiHhK4wWenm1IZ_aCWD2Vdo3cd3mMdv2zAQhY_pEriTx4T7Ow2qFFw2NcySbsUg6fM6ZcwLCw',mdrd: 'CjNkalNc4GdRbOQ_nkPi59D1UKlidEoTka-CONiHTR6Vmj4tp61kC9ppILkLsIVn3uwwMxn35iFvPQD8sc1UiMYe6ODm2TlI0binzQl4pL4V5oUfc5P1q61ydImTN6rWQg1lAn7FyEe_XEDwWR5HKton9gHnzogObEl_THanHvjAXybeAu7PZtdBIv1wC44MdsrQ-OOiMh-h2T2lvfvOgNKLwww9sEqGdKRDviCWzCFReZafBKLtVmTRe8Yz2_JU2U6-jqeIviP8e3Q4frMmIgcBkf5IrvMCz31vcNdtZcRk7CtMe0Kp_rDZAchzdDseA2fjnJf3radh6vU41YO0sJtBfJzP0W2qp-kN7ZJjoIt2mRxIVYO4nvlkLs4g23UfJehSrwdAI5p6Fbe04BUbxOA49bxLi5d1AVjO2fRYLKrZ8KSscVCrwhxAoX9mO_1sa9-D1I7Z1IB57KdEc8e-Z-C5FkH1LzylzSZJnyBvLnM0O5WT_oH3uVl8cmbF9tvtWplIvKzYtL9c5nYHUhZnp3Wg9ho',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a6efcb32bc44f500';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/products/bronze-sandals.js?__cf_chl_rt_tk=CmRHfFFToz30PMy6i5GKz_AAG4hYaJVx5eYahKWaapts9FIqNN1Ae1MFr_mUD0sMZTcGLPnDk-b3dkfUP6_JqTFJZoKGOUuUkOiAofOH07sOFRlNboYFXPNKZSDRfk-OhAKL1phhcJPCXEsVT71_tIBJAUrgumcSQEeS7ChLR1U"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    var t = {
+  "bg": {
+    "content-title": "Връзката Ви трябва да се провери, преди да продължите",
+    "title": "Проверка на връзката Ви..."
+  },
+  "bn": {
+    "content-title": "এগোনোর আগে আপনার সংযোগ যাচাই করতে হবে"
