@@ -1,0 +1,15 @@
+2026-12-25T12:53:40.130Z [INFO ] (Customer login › "Forgot your password?" swaps the login form for the recovery form) ▶ START ""Forgot your password?" swaps the login form for the recovery form" (attempt 1, worker 0)
+2026-12-25T12:53:40.138Z [INFO ] (Customer login › "Forgot your password?" swaps the login form for the recovery form) Navigating to https://sauce-demo.myshopify.com/account/login
+2026-12-25T12:53:40.603Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-25T12:53:40.606Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form) Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2026-12-25T12:53:40.695Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-25T12:53:40.696Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-25T12:53:40.788Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-25T12:53:40.889Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-25T12:53:40.932Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2026-12-25T12:53:41.021Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:console) console.error: Provider's accounts list is empty.
+2026-12-25T12:53:41.281Z [DEBUG] (Customer login › "Forgot your password?" swaps the login form for the recovery form:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-25T12:53:41.327Z [INFO ] (Customer login › "Forgot your password?" swaps the login form for the recovery form) ■ END status=passed duration=1197ms

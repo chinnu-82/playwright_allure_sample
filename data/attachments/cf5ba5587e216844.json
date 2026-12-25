@@ -1,0 +1,28 @@
+{
+  "total": 107,
+  "firstParty": 79,
+  "apiCalls": 8,
+  "failed": 12,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 49,
+  "p95Ms": 165,
+  "slowestUrl": "194ms https://sauce-demo.myshopify.com/api/collect",
+  "byResourceType": {
+    "document": 4,
+    "other": 17,
+    "stylesheet": 2,
+    "script": 49,
+    "image": 18,
+    "ping": 6,
+    "fetch": 11
+  },
+  "byStatus": {
+    "200": 94,
+    "204": 2,
+    "301": 2,
+    "302": 2,
+    "failed": 4,
+    "pending": 3
+  }
+}

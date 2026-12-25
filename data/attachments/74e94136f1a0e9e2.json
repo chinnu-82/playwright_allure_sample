@@ -1,0 +1,28 @@
+{
+  "total": 218,
+  "firstParty": 172,
+  "apiCalls": 16,
+  "failed": 22,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 29,
+  "p95Ms": 110,
+  "slowestUrl": "253ms https://tag.marinsm.com/serve/55f0a404808337080a0001ab.js",
+  "byResourceType": {
+    "document": 8,
+    "other": 44,
+    "stylesheet": 4,
+    "script": 90,
+    "image": 40,
+    "ping": 12,
+    "fetch": 20
+  },
+  "byStatus": {
+    "200": 193,
+    "204": 4,
+    "301": 4,
+    "302": 2,
+    "failed": 8,
+    "pending": 7
+  }
+}

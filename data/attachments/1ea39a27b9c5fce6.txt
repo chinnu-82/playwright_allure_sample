@@ -1,3 +1,0 @@
-2026-12-24T13:01:11.029Z [INFO ] (Product details › Product page shows correct title and price for Grey jacket) ▶ START "Product page shows correct title and price for Grey jacket" (attempt 1, worker 8)
-2026-12-24T13:01:11.129Z [INFO ] (Product details › Product page shows correct title and price for Grey jacket:api) GET /products/grey-jacket.js -> 429 in 73ms
-2026-12-24T13:01:11.222Z [INFO ] (Product details › Product page shows correct title and price for Grey jacket) ■ END status=failed duration=193ms
