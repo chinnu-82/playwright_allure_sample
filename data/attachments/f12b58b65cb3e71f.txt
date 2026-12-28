@@ -1,0 +1,10 @@
+2026-12-28T15:13:57.885Z [INFO ] (Customer login › Browser validation flags malformed email "@missing-local.org") ▶ START "Browser validation flags malformed email "@missing-local.org"" (attempt 1, worker 0)
+2026-12-28T15:13:57.893Z [INFO ] (Customer login › Browser validation flags malformed email "@missing-local.org") Navigating to https://sauce-demo.myshopify.com/account/login
+2026-12-28T15:13:58.542Z [DEBUG] (Customer login › Browser validation flags malformed email "@missing-local.org") Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2026-12-28T15:13:58.593Z [DEBUG] (Customer login › Browser validation flags malformed email "@missing-local.org":network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2026-12-28T15:13:58.687Z [DEBUG] (Customer login › Browser validation flags malformed email "@missing-local.org":network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2026-12-28T15:13:58.714Z [DEBUG] (Customer login › Browser validation flags malformed email "@missing-local.org":network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2026-12-28T15:13:58.836Z [INFO ] (Customer login › Browser validation flags malformed email "@missing-local.org") ■ END status=passed duration=951ms

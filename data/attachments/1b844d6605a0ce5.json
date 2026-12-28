@@ -1,0 +1,82 @@
+[
+  {
+    "id": 28,
+    "method": "POST",
+    "url": "https://sauce-demo.myshopify.com/api/collect",
+    "resourceType": "fetch",
+    "firstParty": true,
+    "startedAt": "2026-12-28T15:14:39.775Z",
+    "outcome": "failed",
+    "requestHeaders": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://sauce-demo.myshopify.com/search?q=zzqx-no-such-product&type=product",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Safari/537.36",
+      "sec-ch-ua": "\"HeadlessChrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "content-type": "application/json",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "en-GB,en;q=0.9"
+    },
+    "requestBody": "{\"v\":1,\"s\":{\"wd\":true,\"ua\":false,\"cf\":true,\"be\":true,\"nm\":false,\"nc\":false,\"ka\":false,\"sa\":false,\"ta\":false,\"pt\":false,\"mp\":false,\"sd\":false},\"c\":{\"s\":\"4.3.000000000000000000000000100000000000000000000003275\"},\"l\":\"3.2.0\"}",
+    "status": 204,
+    "statusText": "",
+    "responseHeaders": {
+      "x-request-id": "d034ab61-44f1-43ed-8e88-a0087597ff21-1798470879",
+      "cf-cache-status": "DYNAMIC",
+      "x-dc": "gcp-us-central1",
+      "x-permitted-cross-domain-policies": "none",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2BXqDuCWekSfh3NCnm7a7kGyFMhKDkcd9PZiepQRTCSlS7R%2FLdWqE%2Fx79gI%2FT124K3WVSeTh7gzxQ9NYP9OxMtZasJENpmX3infvvfvPr7wGEqztaFGE9rEgCfBPZi78IsAyjZZ9ByGvhkQ%3D%3D\"}]}",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "server-timing": "cfExtPri",
+      "date": "Mon, 28 Dec 2026 15:14:39 GMT",
+      "priority": "u=1,i",
+      "cache-control": "no-store",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+      "x-download-options": "noopen",
+      "cf-ray": "a71184169bd7b32d-MSP",
+      "x-xss-protection": "1; mode=block",
+      "server": "cloudflare"
+    },
+    "failure": "net::ERR_ABORTED",
+    "durationMs": 106.8,
+    "responseBody": "<body unavailable (redirect or page closed)>"
+  },
+  {
+    "id": 35,
+    "method": "POST",
+    "url": "https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch",
+    "resourceType": "fetch",
+    "firstParty": true,
+    "startedAt": "2026-12-28T15:14:39.875Z",
+    "outcome": "pending",
+    "requestHeaders": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://sauce-demo.myshopify.com/search?q=zzqx-no-such-product&type=product",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Safari/537.36",
+      "sec-ch-ua": "\"HeadlessChrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "content-type": "text/plain",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "en-GB,en;q=0.9"
+    },
+    "requestBody": "{\"events\":[{\"schema_id\":\"web_pixels_manager_init/3.2\",\"payload\":{\"version\":\"c50d2325wfc30a9cap0b53a4c9m90cc2209\",\"bundle_target\":\"modern\",\"page_url\":\"https://sauce-demo.myshopify.com/search?q=zzqx-no-such-product&type=product\",\"shop_id\":3991157,\"surface\":\"storefront-renderer\",\"status\":\"initialized\",\"user_can_be_tracked\":\"true\"},\"metadata\":{\"event_created_at_ms\":1798470879842}},{\"schema_id\":\"web_pixels_manager_event_publish/1.7\",\"payload\":{\"version\":\"c50d2325wfc30a9cap0b53a4c9m90cc2209\",\"bundle_target\":\"modern\",\"page_url\":\"https://sauce-demo.myshopify.com/search?q=zzqx-no-such-product&type=product\",\"shop_id\":3991157,\"surface\":\"storefront-renderer\",\"event_name\":\"page_viewed\",\"event_type\":\"standard\",\"user_can_be_tracked\":\"true\",\"event_id\":\"sh-bd37cc03-97BC-4413-10C8-DE6A069C4A2B\"},\"metadata\":{\"event_created_at_ms\":1798470879843}},{\"schema_id\":\"web_pixels_manager_event_publish/1.7\",\"payload\":{\"version\":\"c50d2325wfc30a9cap0b53a4c9m90cc2209\",\"bundle_target\":\"modern\",\"page_url\":\"https://sauce-demo.myshopify.com/search?q=zzqx-no-such-product&type=product\",\"shop_id\":3991157,\"surface\":\"storefront-renderer\",\"event_name\":\"search_submitted\",\"event_type\":\"standard\",\"user_can_be_tracked\":\"true\",\"event_id\":\"sh-bd37cc0b-A9A8-4568-FA54-99F7CED61159\"},\"metadata\":{\"event_created_at_ms\":1798470879844}}],\"metadata\":{\"event_sent_at_ms\":1798470879867}}"
+  },
+  {
+    "id": 39,
+    "method": "POST",
+    "url": "https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch",
+    "resourceType": "fetch",
+    "firstParty": true,
+    "startedAt": "2026-12-28T15:14:39.974Z",
+    "outcome": "pending",
+    "requestHeaders": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "referer": "https://sauce-demo.myshopify.com/search?q=zzqx-no-such-product&type=product",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Safari/537.36",
+      "sec-ch-ua": "\"HeadlessChrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "content-type": "text/plain",
+      "sec-ch-ua-mobile": "?0",
+      "accept-language": "en-GB,en;q=0.9"
+    },
+    "requestBody": "{\"events\":[{\"schema_id\":\"web_pixels_manager_pixel_register/3.8\",\"payload\":{\"version\":\"c50d2325wfc30a9cap0b53a4c9m90cc2209\",\"page_url\":\"https://sauce-demo.myshopify.com/search?q=zzqx-no-such-product&type=product\",\"shop_id\":3991157,\"surface\":\"storefront-renderer\",\"pixel_id\":\"shopify-custom-pixel\",\"pixel_app_id\":\"shopify-pixel\",\"pixel_source\":\"CUSTOM\",\"pixel_runtime_context\":\"LAX\",\"pixel_script_version\":\"0541\",\"pixel_event_schema_version\":\"v1\",\"user_can_be_tracked\":\"true\",\"bundle_target\":\"modern\",\"duration\":116,\"start_time\":436,\"session_id\":\"sh-bd37cbfb-50D0-49B5-D1D0-205A3DB8654B\",\"status\":\"registered\"},\"metadata\":{\"event_created_at_ms\":1798470879961}}],\"metadata\":{\"event_sent_at_ms\":1798470879962}}"
+  }
+]
