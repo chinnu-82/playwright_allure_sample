@@ -1,0 +1,1 @@
+2026-12-29T14:19:49.282Z [ERROR] Failed to load resource: the server responded with a status of 404 ()  @ https://sauce-demo.myshopify.com/pages/shipping:0:0

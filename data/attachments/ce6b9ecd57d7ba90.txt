@@ -1,0 +1,3 @@
+2026-12-29T14:19:31.202Z [INFO ] (Product details › Product page shows correct title and price for Bronze sandals) ▶ START "Product page shows correct title and price for Bronze sandals" (attempt 1, worker 15)
+2026-12-29T14:19:31.300Z [INFO ] (Product details › Product page shows correct title and price for Bronze sandals:api) GET /products/bronze-sandals.js -> 429 in 63ms
+2026-12-29T14:19:31.373Z [INFO ] (Product details › Product page shows correct title and price for Bronze sandals) ■ END status=failed duration=171ms
