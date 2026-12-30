@@ -1,0 +1,2 @@
+2026-12-30T13:28:32.783Z [LOG] recaptchacompat disabled  @ https://js.hcaptcha.com/1/api.js?render=explicit&recaptchacompat=off&onload=__shopify_hcap_load_aep9tkwj:3:749282
+2026-12-30T13:28:32.921Z [ERROR] Provider's accounts list is empty.  @ https://sauce-demo.myshopify.com/account/login:0:0

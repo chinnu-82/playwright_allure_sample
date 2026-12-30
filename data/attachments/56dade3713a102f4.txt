@@ -1,3 +1,0 @@
-2026-12-29T14:19:22.136Z [INFO ] (Checkout › Shipping details are accepted for Name with apostrophe) ▶ START "Shipping details are accepted for Name with apostrophe" (attempt 3, worker 9)
-2026-12-29T14:19:22.230Z [INFO ] (Checkout › Shipping details are accepted for Name with apostrophe:api) GET /products/grey-jacket.js -> 429 in 65ms
-2026-12-29T14:19:22.290Z [INFO ] (Checkout › Shipping details are accepted for Name with apostrophe) ■ END status=failed duration=154ms
