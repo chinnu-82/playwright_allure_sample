@@ -1,0 +1,31 @@
+{
+  "total": 182,
+  "firstParty": 39,
+  "apiCalls": 7,
+  "failed": 8,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 139,
+  "p95Ms": 282,
+  "slowestUrl": "308ms https://shopify-assets.shopifycdn.com/shopifycloud/arrive-server/pay/vite-pay/assets/PageLoaded-C2NjkktoRJ8zSDt8.js",
+  "byResourceType": {
+    "document": 6,
+    "other": 6,
+    "stylesheet": 4,
+    "script": 131,
+    "image": 8,
+    "ping": 3,
+    "fetch": 20,
+    "font": 3,
+    "xhr": 1
+  },
+  "byStatus": {
+    "200": 170,
+    "202": 1,
+    "204": 2,
+    "301": 1,
+    "302": 1,
+    "failed": 2,
+    "pending": 5
+  }
+}

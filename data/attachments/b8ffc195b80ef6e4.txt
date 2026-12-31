@@ -1,0 +1,3 @@
+2026-12-31T13:44:15.207Z [INFO ] (Checkout › Shipping details are accepted for UK resident) ▶ START "Shipping details are accepted for UK resident" (attempt 3, worker 4)
+2026-12-31T13:44:15.306Z [INFO ] (Checkout › Shipping details are accepted for UK resident:api) GET /products/grey-jacket.js -> 429 in 78ms
+2026-12-31T13:44:15.389Z [INFO ] (Checkout › Shipping details are accepted for UK resident) ■ END status=failed duration=182ms

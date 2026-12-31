@@ -1,0 +1,27 @@
+{
+  "total": 48,
+  "firstParty": 38,
+  "apiCalls": 4,
+  "failed": 5,
+  "httpErrors": 0,
+  "slow": 0,
+  "averageMs": 84,
+  "p95Ms": 203,
+  "slowestUrl": "211ms https://sauce-demo.myshopify.com/cdn/shop/t/2/assets/cc-visa.png?v=60401960785579442311394656066",
+  "byResourceType": {
+    "document": 2,
+    "other": 6,
+    "stylesheet": 1,
+    "script": 21,
+    "image": 10,
+    "ping": 3,
+    "fetch": 5
+  },
+  "byStatus": {
+    "200": 40,
+    "204": 1,
+    "301": 1,
+    "failed": 2,
+    "pending": 4
+  }
+}
