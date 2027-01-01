@@ -1,0 +1,12 @@
+2027-01-01T14:15:57.008Z [INFO ] (Customer login › Login page renders every element a customer needs to sign in) ▶ START "Login page renders every element a customer needs to sign in" (attempt 1, worker 0)
+2027-01-01T14:15:57.015Z [INFO ] (Customer login › Login page renders every element a customer needs to sign in) Navigating to https://sauce-demo.myshopify.com/account/login
+2027-01-01T14:15:57.765Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2027-01-01T14:15:57.821Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in) Navigation finished with HTTP 200
+    {
+      "url": "https://sauce-demo.myshopify.com/account/login"
+    }
+2027-01-01T14:15:57.960Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2027-01-01T14:15:57.966Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2027-01-01T14:15:58.090Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2027-01-01T14:15:58.198Z [DEBUG] (Customer login › Login page renders every element a customer needs to sign in:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2027-01-01T14:15:58.246Z [INFO ] (Customer login › Login page renders every element a customer needs to sign in) ■ END status=passed duration=1238ms

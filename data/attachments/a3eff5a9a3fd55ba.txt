@@ -1,9 +1,0 @@
-2026-12-31T13:44:32.274Z [INFO ] (Product details › Sold-out product "White sandals" cannot be added to the cart) ▶ START "Sold-out product "White sandals" cannot be added to the cart" (attempt 1, worker 16)
-2026-12-31T13:44:32.290Z [INFO ] (Product details › Sold-out product "White sandals" cannot be added to the cart) Opening product white-sandals
-2026-12-31T13:44:32.764Z [DEBUG] (Product details › Sold-out product "White sandals" cannot be added to the cart:network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
-2026-12-31T13:44:32.953Z [DEBUG] (Product details › Sold-out product "White sandals" cannot be added to the cart:network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
-2026-12-31T13:44:32.961Z [DEBUG] (Product details › Sold-out product "White sandals" cannot be added to the cart:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
-2026-12-31T13:44:33.072Z [DEBUG] (Product details › Sold-out product "White sandals" cannot be added to the cart:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
-2026-12-31T13:44:33.105Z [DEBUG] (Product details › Sold-out product "White sandals" cannot be added to the cart:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
-2026-12-31T13:44:33.207Z [DEBUG] (Product details › Sold-out product "White sandals" cannot be added to the cart:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
-2026-12-31T13:44:33.248Z [INFO ] (Product details › Sold-out product "White sandals" cannot be added to the cart) ■ END status=passed duration=975ms

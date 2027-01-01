@@ -1,0 +1,26 @@
+2027-01-01T14:16:57.532Z [INFO ] (Allure feature showcase › Browser console capture and analysis) ▶ START "Browser console capture and analysis" (attempt 1, worker 19)
+2027-01-01T14:16:57.908Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2027-01-01T14:16:58.022Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2027-01-01T14:16:58.026Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2027-01-01T14:16:58.147Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2027-01-01T14:16:58.195Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2027-01-01T14:16:58.284Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:console) console.error: [demo] recommendation widget failed to load
+2027-01-01T14:16:58.294Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2027-01-01T14:16:58.667Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:network) Request failed: GET https://dk7vxmpleem9z.cloudfront.net/sgmnt.min.js (net::ERR_BLOCKED_BY_ORB)
+2027-01-01T14:16:58.699Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:network) Request failed: POST https://sauce-demo.myshopify.com/api/collect (net::ERR_ABORTED)
+2027-01-01T14:16:58.710Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:network) Request failed: GET https://www.marinsoftware.com/ (net::ERR_BLOCKED_BY_ORB)
+2027-01-01T14:16:58.758Z [DEBUG] (Allure feature showcase › Browser console capture and analysis:network) Request failed: POST https://sauce-demo.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch (net::ERR_ABORTED)
+2027-01-01T14:16:58.776Z [INFO ] (Allure feature showcase › Browser console capture and analysis) DATA console.summary
+    {
+      "total": 4,
+      "errors": 1,
+      "warnings": 1,
+      "pageErrors": 0,
+      "byType": {
+        "info": 1,
+        "log": 1,
+        "warning": 1,
+        "error": 1
+      }
+    }
+2027-01-01T14:16:58.778Z [INFO ] (Allure feature showcase › Browser console capture and analysis) ■ END status=passed duration=1246ms
